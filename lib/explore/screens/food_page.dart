@@ -47,7 +47,7 @@ class _FoodPageState extends State<FoodPage> {
 
     Future<List<BucketListEntry>> fetchBucketList(CookieRequest request) async {
       final response =
-          await request.get('http://marla-marlena-lohkan.pbp.cs.ui.ac.id/bucket-list/json/');
+          await request.get('https://lohkan-abhiseka-production.up.railway.app/bucket-list/json/');
 
       // Melakukan decode response menjadi bentuk json
       var data = response;
@@ -182,7 +182,7 @@ class _FoodPageState extends State<FoodPage> {
                     if (bookmarkFormKey.currentState!.validate()) {
                       try {
                         final response = await request.post(
-                          'http://marla-marlena-lohkan.pbp.cs.ui.ac.id/explore/add-to-bucket-list/$foodId/$selectedId/',
+                          'https://lohkan-abhiseka-production.up.railway.app/explore/add-to-bucket-list/$foodId/$selectedId/',
                           jsonEncode({
                             'name': selectedValue,
                           }),
@@ -325,7 +325,7 @@ class _FoodPageState extends State<FoodPage> {
                           );
                           if (confirmDelete) {
                             final response = await request.postJson(
-                              "http://marla-marlena-lohkan.pbp.cs.ui.ac.id/explore/delete-food-flutter/${widget.food.pk}/",
+                              "https://lohkan-abhiseka-production.up.railway.app/explore/delete-food-flutter/${widget.food.pk}/",
                               jsonEncode(
                                 <String, String>{
                                   'delete': 'yes',

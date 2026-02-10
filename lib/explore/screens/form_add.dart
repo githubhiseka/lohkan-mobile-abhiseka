@@ -289,7 +289,7 @@ class _AddFoodFormState extends State<AddFoodForm> {
                   onPressed: () async {
                     if (_formKey.currentState!.validate()) {
                       final response = await request.postJson(
-                        "http://marla-marlena-lohkan.pbp.cs.ui.ac.id/explore/add-food-flutter/",
+                        "https://lohkan-abhiseka-production.up.railway.app/explore/add-food-flutter/",
                         jsonEncode(<String, String>{
                           'name': _name,
                           'description': _description,

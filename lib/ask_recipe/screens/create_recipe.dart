@@ -81,7 +81,7 @@ class _CreateRecipeScreenState extends State<CreateRecipeScreen> {
 
   // Fungsi untuk membuat resep baru dengan validasi input
   Future<void> _createRecipe() async {
-      final url = 'http://marla-marlena-lohkan.pbp.cs.ui.ac.id/ask_recipe/create_recipe_flutter/';
+      final url = 'https://lohkan-abhiseka-production.up.railway.app/ask_recipe/create_recipe_flutter/';
 
     // Validasi jika ada field yang kosong
     if (_titleController.text.isEmpty ||
@@ -114,7 +114,7 @@ class _CreateRecipeScreenState extends State<CreateRecipeScreen> {
     }
 
     // Validasi nama resep unik
-    final existingRecipesUrl = 'http://marla-marlena-lohkan.pbp.cs.ui.ac.id/ask_recipe/json/';
+    final existingRecipesUrl = 'https://lohkan-abhiseka-production.up.railway.app/ask_recipe/json/';
     try {
       final response = await http.get(Uri.parse(existingRecipesUrl));
       if (response.statusCode == 200) {

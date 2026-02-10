@@ -36,7 +36,7 @@ Future<void> _fetchComments() async {
   final request = Provider.of<CookieRequest>(context, listen: false);
 
   try {
-    final response = await request.get('http://marla-marlena-lohkan.pbp.cs.ui.ac.id/article/json/');
+    final response = await request.get('https://lohkan-abhiseka-production.up.railway.app/article/json/');
 
     if (response != null) {
       List<dynamic> jsonResponse = response;
@@ -79,7 +79,7 @@ Future<void> _fetchComments() async {
       final request = Provider.of<CookieRequest>(context, listen: false);
       try {
         await request.postJson(
-        'http://marla-marlena-lohkan.pbp.cs.ui.ac.id/article/article/${widget.articleId}/add_comment_flutter/', 
+        'https://lohkan-abhiseka-production.up.railway.app/article/article/${widget.articleId}/add_comment_flutter/', 
 
         jsonEncode(<String, String>{
                 'article_id': widget.articleId,  

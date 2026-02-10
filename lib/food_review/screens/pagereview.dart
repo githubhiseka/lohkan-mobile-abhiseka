@@ -27,7 +27,7 @@ class PageFoodReviewState extends State<PageFoodReview> {
   }
 
   Future<Map<String, dynamic>> fetchAndProcessReviews() async {
-    var url = Uri.parse('http://marla-marlena-lohkan.pbp.cs.ui.ac.id/food-review/json/');
+    var url = Uri.parse('https://lohkan-abhiseka-production.up.railway.app/food-review/json/');
     final response = await http.get(url);
     if (response.statusCode == 200) {
       List<ReviewEntry> entries = reviewEntryFromJson(response.body);
@@ -178,7 +178,7 @@ class PageFoodReviewState extends State<PageFoodReview> {
 
                     // Perform POST request
                     var response = await request.postJson(
-                      'http://marla-marlena-lohkan.pbp.cs.ui.ac.id/food-review/create-review-flutter/',
+                      'https://lohkan-abhiseka-production.up.railway.app/food-review/create-review-flutter/',
                       jsonEncode({
                         'name': normalizedFoodName,
                         'food_type': selectedFoodType,

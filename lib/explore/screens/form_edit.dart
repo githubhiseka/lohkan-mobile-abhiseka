@@ -310,7 +310,7 @@ class _EditFoodFormState extends State<EditFoodForm> {
                     if (_formKey.currentState!.validate()) {
                       // Kirim ke Django dan tunggu respons
                       final response = await request.postJson(
-                        "http://marla-marlena-lohkan.pbp.cs.ui.ac.id/explore/edit-food-flutter/${widget.food.pk}/",
+                        "https://lohkan-abhiseka-production.up.railway.app/explore/edit-food-flutter/${widget.food.pk}/",
                         jsonEncode(<String, String>{
                           'name': _name,
                           'description': _description,

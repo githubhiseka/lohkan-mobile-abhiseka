@@ -99,7 +99,7 @@ class _HomePageState extends State<HomePage> {
                     final request = context
                         .read<CookieRequest>(); // Ambil instance CookieRequest
                     final response = await request.logout(
-                        "http://marla-marlena-lohkan.pbp.cs.ui.ac.id/auth/logout/"); // Endpoint logout
+                        "https://lohkan-abhiseka-production.up.railway.app/auth/logout/"); // Endpoint logout
 
                     if (context.mounted) {
                       // Pastikan context masih tersedia

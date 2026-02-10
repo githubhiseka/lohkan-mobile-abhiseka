@@ -168,7 +168,7 @@ class FoodItemCard extends StatelessWidget {
                       final request = context.read<CookieRequest>();
                       try {
                         final response = await request.post(
-                          'http://marla-marlena-lohkan.pbp.cs.ui.ac.id/bucket-list/remove-food/$foodId/$bucketId/',
+                          'https://lohkan-abhiseka-production.up.railway.app/bucket-list/remove-food/$foodId/$bucketId/',
                           {},
                         );
 

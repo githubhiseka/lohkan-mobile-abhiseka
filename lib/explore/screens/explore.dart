@@ -120,7 +120,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
     final request = context.watch<CookieRequest>();
     Future<List<Food>> fetchFood(CookieRequest request) async {
       final response = await request
-          .get('http://marla-marlena-lohkan.pbp.cs.ui.ac.id/explore/json/');
+          .get('https://lohkan-abhiseka-production.up.railway.app/explore/json/');
 
       // Melakukan decode response menjadi bentuk json
       var data = response;

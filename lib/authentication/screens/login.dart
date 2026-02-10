@@ -119,7 +119,7 @@ class _LoginPageState extends State<LoginPage> {
 
                   // Proses login
                   final response = await request.login(
-                      "http://marla-marlena-lohkan.pbp.cs.ui.ac.id/auth/login/",
+                      "https://lohkan-abhiseka-production.up.railway.app/auth/login/",
                       {
                         'username': username,
                         'password': password,
